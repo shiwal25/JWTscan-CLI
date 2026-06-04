@@ -1,13 +1,7 @@
 package main
 
-import (
-	"bufio"
-	"os"
-	"strings"
-)
+import "main.go/cmd"
 
 func main() {
-	reader := bufio.NewReader(os.Stdin)
-	name, _ := reader.ReadString('\n')
-	name = strings.TrimSpace(name)
+	cmd.Execute()
 }
